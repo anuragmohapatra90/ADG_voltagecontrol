@@ -25,7 +25,7 @@ The checkout refuses to overwrite local tracked changes. Close an old dashboard 
 helper=(ROOT/'scripts/colab_checkout.py').read_text()
 code('''REPOSITORY = "anuragmohapatra90/ADG_voltagecontrol"
 GIT_REF = "main"
-PRIVATE_REPO = True
+PRIVATE_REPO = False
 
 # Close the previous server before refreshing its source.
 if 'grid_app' in globals():

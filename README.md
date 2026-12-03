@@ -18,7 +18,7 @@ The right-hand diagnostics show **ΔP/ΔQ relative to uncontrolled**, with **MAX
 
 **Load new scenario** immediately shows a loading label and spinner, disables duplicate clicks and marks the previous plot as pending. Results and diagnostics update together. A failed power flow leaves the last valid scenario visible, shows a persistent error and releases the controls so another setting or scenario can be tried. Sidebar labels and values stay readable in light or dark browser themes. Gain hints explain the penalty direction: increasing kP/kQ discourages the corresponding power change; increasing kV puts more weight on voltage correction.
 
-After merging a PR, reopen the same GitHub-linked Colab URL, restart the runtime and Run all. No notebook uploads are needed. This repository is private, so the checkout still needs its read-only GitHub token through the Colab secret `GITHUB_TOKEN` or hidden prompt.
+After merging a PR, reopen the same GitHub-linked Colab URL, restart the runtime and Run all. No notebook uploads are needed. This repository is public, so no token is needed. If you make it private, set `PRIVATE_REPO = True` in the checkout cell and provide a read-only token through the Colab secret `GITHUB_TOKEN` or hidden prompt.
 
 ## Experiment
 
