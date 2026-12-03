@@ -1,6 +1,6 @@
 # Voltage control for ADG
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anuragmohapatra90/THI_voltagecontrol/blob/main/Grid_Control_Lab.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anuragmohapatra90/ADG_voltagecontrol/blob/main/Grid_Control_Lab.ipynb)
 
 The grid, household loading, PV generation and three DER control sites come from [ADG_datadriven](https://github.com/anuragmohapatra90/ADG_datadriven). A Gradio dashboard compares **Uncontrolled**, **OLTC** and **MLP + MPC** together. Two tabs show the same scenario with either a **Local OLTC** or an **MLP-informed OLTC**.
 
